@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce - Arquitectura en Capas</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            background: #f0f2f5;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        input,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .resultado {
+            margin-top: 15px;
+            padding: 10px;
+            background: #e9ecef;
+            border-radius: 4px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Carrito de Compras</h2>
+        <p><i>Arquitectura en Capas (Grupo 3)</i></p>
+        <label>ID Producto (1=Laptop, 2=Mouse, 3=Monitor):</label>
+        <input type="number" id="txtId" placeholder="Ej: 1">
+        <label>Cantidad:</label>
+        <input type="number" id="txtCantidad" placeholder="Ej: 1" value="1">
+        <button id="btnComprar">Calcular Precio</button>
+        <div id="divResultado" class="resultado"></div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
